@@ -30,7 +30,7 @@ queries for the property graph:
 - return the number of tokens in file
 - return the number of documents with token
 
-## Latex to SymPy (for AST and for applying transformations)
+## Latex math equation to SymPy (for AST and for applying transformations)
 
 https://physicsderivationgraph.blogspot.com/2020/05/replacing-symbols-in-sympy-expression.html
 
