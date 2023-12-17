@@ -21,7 +21,7 @@ node:token
   - token length
   - hash of the token
   - token offset in file
-  - latex type: environment/math/display text/macros/comment
+  - latex type: environment/math equation/math variable or constant/display text/macros/comment
 
 directed edge:file_has_token
 </pre>
