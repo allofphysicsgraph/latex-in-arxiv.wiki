@@ -3,7 +3,7 @@
 1. parse Latex documents
 1. in each document, 
    * identify math equations 
-   * identify variables (and associated units)
+   * identify variables (and associated units, range, type: real, imaginary, complex, scalar, vector, matrix)
    * identify numeric constants (and associated units)
 1. convert math equations into Abstract Syntax Tree (AST)
 1. find the missing steps between math equations
