@@ -9,6 +9,7 @@
    1. identify numeric constants (and associated units)
    1. associate a variable in a math equation AST with a variable definition (and associated units, range, type)
    1. find the missing steps between math equations
+
 1. find common variables or equations across different papers
 
 ## a draft property graph schema for latex-in-arxiv
