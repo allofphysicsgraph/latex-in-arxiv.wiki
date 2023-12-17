@@ -1,6 +1,7 @@
 # Roadmap
 
 1. parse Latex documents
+   1. deal with improperly formatted content
 1. in each document, 
    1. identify math equations 
       1. convert math equations into Abstract Syntax Tree (AST)
