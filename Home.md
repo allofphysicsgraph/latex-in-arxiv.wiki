@@ -5,7 +5,9 @@
    * identify math equations 
    * identify variables (and associated units, range, type: real, imaginary, complex, scalar, vector, matrix)
    * identify numeric constants (and associated units)
+1. associate variables with their definitions
 1. convert math equations into Abstract Syntax Tree (AST)
+1. associate a variable in a math equation AST with a variable definition (and associated units, range, type)
 1. find the missing steps between math equations
 
 ## a draft property graph schema for latex-in-arxiv
